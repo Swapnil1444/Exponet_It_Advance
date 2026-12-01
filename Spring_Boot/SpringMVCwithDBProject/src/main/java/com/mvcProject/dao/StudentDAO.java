@@ -26,10 +26,10 @@ public class StudentDAO {
 
 	}
 
-	public Student chackUsernameAndPassword(String username, String password) {
+	public List<Student> chackUsernameAndPassword(String username, String password) {
 		Session s = sf.openSession();
 		return s.createQuery("from Student where username=:user and password=:pass", Student.class)
-				.setParameter("user", username).setParameter("pass", password).getSingleResult();
+				.setParameter("user", username).setParameter("pass", password).getResultList();
 		//return null;
 	}
 	

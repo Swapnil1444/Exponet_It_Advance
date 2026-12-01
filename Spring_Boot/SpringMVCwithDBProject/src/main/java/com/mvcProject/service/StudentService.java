@@ -22,7 +22,17 @@ public class StudentService {
 
 	public Student loginStudent(String username, String password) {
 
-		return dao.chackUsernameAndPassword(username, password);
+		
+		List<Student> studList=dao.chackUsernameAndPassword(username, password);
+		if(studList.isEmpty()) {
+			throw new RuntimeException("Student not Exting...!");
+		}
+	
+		if(studList.size()<=1) {
+			throw new RuntimeException("Multipale Student..!");
+		}
+		
+		return studList.get(0);
 	}
 
 	public List<Student> getListStudent() {
