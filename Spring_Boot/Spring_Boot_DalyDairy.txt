@@ -6,3 +6,5 @@ Day 5- spring boot mvc project to create and understand to Structure and depende
 day 6- spring boot mvc with jpa hibernate to get clind data and stored db mysql8 
 Day 7- SpringBoot undsating internal working with @SpringBootAppliction 
 Day 8- Spring boot : Lombok to using to easy to create the model class using annotions
+Day 9- Spring boot : actuator it provide the bulding features to track application 
+Day 10- Spring Boot: Log we can provide multipale log patters to show the log 

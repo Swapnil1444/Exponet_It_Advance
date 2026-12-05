@@ -13,7 +13,7 @@
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>war</packaging>
 	<name>SpringBootLomBok</name>
-	<description>to using lombook to us the model class to auto setter getter</description>
+	<description>lombook to us the model class to auto setter getter</description>
 	<url/>
 	<licenses>
 		<license/>
