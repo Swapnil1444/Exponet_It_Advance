@@ -1,10 +1,12 @@
 Day 1- maven : binding and packaging with command like: clean,install,test,compile,package, clean install
 Day 2- maven : Depadance mang & maven repo private & public
 Day 3- Spring Boot and feature 10  with sts install 
-Day 4- frist project -java 21 sts 4 spring 4.1.2 
+Day 4- frist project -java 21 sts 5 Spring boot 4.1.3 and startar dependance
 Day 5- spring boot mvc project to create and understand to Structure and dependence we go thow the jsp and springboot vs spring
 day 6- spring boot mvc with jpa hibernate to get clind data and stored db mysql8 
 Day 7- SpringBoot undsating internal working with @SpringBootAppliction 
 Day 8- Spring boot : Lombok to using to easy to create the model class using annotions
 Day 9- Spring boot : actuator it provide the bulding features to track application 
 Day 10- Spring Boot: Log we can provide multipale log patters to show the log 
+Day 11- Spring boot :Logging to add practical to show pattern and file logger and console loggers 
+Day 12- 

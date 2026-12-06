@@ -1,0 +1,76 @@
+2026-12-05T10:35:07.879+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] com.SpringBootLoggerApplication          : Starting SpringBootLoggerApplication using Java 21.0.12.1 with PID 17000 (D:\Exponet_Advance\Exponet_It_Advance\Spring_Boot\SpringBootLogger\target\classes started by swpni in D:\Exponet_Advance\Exponet_It_Advance\Spring_Boot\SpringBootLogger)
+2026-12-05T10:35:07.880+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] com.SpringBootLoggerApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-12-05T10:35:08.421+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 1001 (http)
+2026-12-05T10:35:08.423+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-05T10:35:08.423+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-05T10:35:08.443+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 559 ms
+2026-12-05T10:35:08.672+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-05T10:35:08.694+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 1001 (http) with context path '/'
+2026-12-05T10:35:08.697+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] com.SpringBootLoggerApplication          : Started SpringBootLoggerApplication in 0.99 seconds (process running for 582.716)
+2026-12-05T10:35:08.699+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
+
+
+==========================
+CONDITION EVALUATION DELTA
+==========================
+
+
+Positive matches:
+-----------------
+
+   LogFileWebEndpointAutoConfiguration#logFileWebEndpoint matched:
+      - Log File found logging.file.name D:/Exponet_Advance/Exponet_It_Advance/Spring_Boot/Logs/loggers.log (LogFileWebEndpointAutoConfiguration.LogFileCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.boot.actuate.logging.LogFileWebEndpoint; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+    None
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2026-12-05T10:35:08.701+05:30  INFO 17000 --- [SpringBootLogger] [restartedMain] com.services.EmployeeService             : Resiter Employee:swapnil
+2026-12-05T10:35:08.701+05:30  WARN 17000 --- [SpringBootLogger] [restartedMain] com.services.EmployeeService             : Employee name is not null
+2026-12-05T10:36:31.545+05:30  INFO 17000 --- [SpringBootLogger] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-05T10:36:31.547+05:30  INFO 17000 --- [SpringBootLogger] [Thread-77] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-05T10:36:31.554+05:30  INFO 17000 --- [SpringBootLogger] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-05 10:38:35 Starting SpringBootLoggerApplication using Java 21.0.12.1 with PID 17000 (D:\Exponet_Advance\Exponet_It_Advance\Spring_Boot\SpringBootLogger\target\classes started by swpni in D:\Exponet_Advance\Exponet_It_Advance\Spring_Boot\SpringBootLogger)
+2026-12-05 10:38:35 No active profile set, falling back to 1 default profile: "default"
+2026-12-05 10:38:36 Tomcat initialized with port 1001 (http)
+2026-12-05 10:38:36 Starting service [Tomcat]
+2026-12-05 10:38:36 Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-05 10:38:36 Root WebApplicationContext: initialization completed in 589 ms
+2026-12-05 10:38:36 Exposing 1 endpoint beneath base path '/actuator'
+2026-12-05 10:38:36 Tomcat started on port 1001 (http) with context path '/'
+2026-12-05 10:38:36 Started SpringBootLoggerApplication in 0.879 seconds (process running for 790.832)
+2026-12-05 10:38:36 Condition evaluation unchanged
+2026-12-05 10:38:36 Resiter Employee:swapnil
+2026-12-05 10:38:36 Employee name is not null
+2026-12-05 10:38:38 Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-05 10:38:38 Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-05 10:38:38 Graceful shutdown complete
+2026-12-05 10:38:38 Starting SpringBootLoggerApplication using Java 21.0.12.1 with PID 17000 (D:\Exponet_Advance\Exponet_It_Advance\Spring_Boot\SpringBootLogger\target\classes started by swpni in D:\Exponet_Advance\Exponet_It_Advance\Spring_Boot\SpringBootLogger)
+2026-12-05 10:38:38 No active profile set, falling back to 1 default profile: "default"
+2026-12-05 10:38:39 Tomcat initialized with port 1001 (http)
+2026-12-05 10:38:39 Starting service [Tomcat]
+2026-12-05 10:38:39 Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-05 10:38:39 Root WebApplicationContext: initialization completed in 832 ms
+2026-12-05 10:38:39 Exposing 1 endpoint beneath base path '/actuator'
+2026-12-05 10:38:39 Tomcat started on port 1001 (http) with context path '/'
+2026-12-05 10:38:39 Started SpringBootLoggerApplication in 1.195 seconds (process running for 793.59)
+2026-12-05 10:38:39 Condition evaluation unchanged
+2026-12-05 10:38:39 Resiter Employee:swapnil
+2026-12-05 10:38:39 Employee name is not null
