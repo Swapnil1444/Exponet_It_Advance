@@ -9,4 +9,4 @@ Day 8- Spring boot : Lombok to using to easy to create the model class using ann
 Day 9- Spring boot : actuator it provide the bulding features to track application 
 Day 10- Spring Boot: Log we can provide multipale log patters to show the log 
 Day 11- Spring boot :Logging to add practical to show pattern and file logger and console loggers 
-Day 12- 
+Day 12- spring boot : loggine -roling best appender
