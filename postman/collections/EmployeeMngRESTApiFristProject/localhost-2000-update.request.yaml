@@ -1,0 +1,21 @@
+$kind: http-request
+name: localhost:2000/update
+description: ""
+url: localhost:2000/update
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"empId\":1,\r
+
+    \    \"empName\":\"Rohit\",\r
+
+    \    \"empSalary\":2345678.00,\r
+
+    \    \"empUsername\":\"Rohit123\",\r
+
+    \    \"empPassword\":\"Rohit@123\"\r
+
+    }"
+order: 3000

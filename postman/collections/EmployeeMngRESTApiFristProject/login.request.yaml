@@ -1,0 +1,7 @@
+$kind: http-request
+url: localhost:2000/login?username=swapnil&password=swapnil123
+method: POST
+queryParams:
+  username: swapnil
+  password: swapnil123
+order: 1000

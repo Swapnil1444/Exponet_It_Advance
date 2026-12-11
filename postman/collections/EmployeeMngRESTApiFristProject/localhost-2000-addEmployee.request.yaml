@@ -1,0 +1,19 @@
+$kind: http-request
+name: localhost:2000/addEmployee
+description: ""
+url: localhost:2000/addEmployee
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"empName\":\"Rohit\",\r
+
+    \    \"empSalary\":2345678.00,\r
+
+    \    \"empUsername\":\"Rohit123\",\r
+
+    \    \"empPassword\":\"Rohit@123\"\r
+
+    }"
+order: 2000
