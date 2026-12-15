@@ -1,7 +1,9 @@
 package com.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -40,8 +42,19 @@ public class EmployeeController {
 	public Employee updateEmployee(@RequestBody Employee employee) {
 		log.debug("Call Upadate Method...!");
 		employeeServices.updateEmployee(employee);
-		
 		return  employee;
+	}
+	
+	@DeleteMapping("/delete/{id}")
+	public String deleteEmployee(@PathVariable int id) {
+		log.debug("Call Delete method on contoller");
+		try {
+		   employeeServices.deleteEmployee(id);
+		   return "Delete Employee Id="+id;
+		}catch (Exception e) {
+			return "Error:"+e;
+		}
+		
 	}
 	
 }

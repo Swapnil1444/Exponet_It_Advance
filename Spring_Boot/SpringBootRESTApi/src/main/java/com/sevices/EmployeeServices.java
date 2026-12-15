@@ -42,13 +42,27 @@ public class EmployeeServices {
 
 	public void updateEmployee(Employee employee) {
 
+		log.warn("employee not null");
 		if(employee==null) {
+			log.error("Error:employee is null ...!");
 			throw new RuntimeException("Employee not ");
 		}
+		
 		employee.setEmpId(employee.getEmpId());
 		Employee emp = employeeRepo.save(employee);
 
 		log.info("Employee update:{}", emp);
+	}
+
+	public void deleteEmployee(int id) {
+		
+		Employee emp=employeeRepo.getById(id);
+		
+		if(emp.getEmpName()==null) {
+			log.debug("employee not found by id {}",id);
+			throw new RuntimeException("Employee not found bye id:"+id);
+		}
+		employeeRepo.deleteById(id);
 	}
 
 }
