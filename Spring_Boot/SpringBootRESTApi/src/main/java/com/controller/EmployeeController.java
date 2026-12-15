@@ -36,7 +36,7 @@ public class EmployeeController {
 		log.info("Add Employee {}",emp);
 		return "Add Employee ";
 	}
-	
+	 
 	
 	@PutMapping("/update")
 	public Employee updateEmployee(@RequestBody Employee employee) {

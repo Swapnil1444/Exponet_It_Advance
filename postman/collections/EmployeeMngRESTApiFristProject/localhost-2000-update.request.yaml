@@ -7,15 +7,15 @@ body:
   type: json
   content: "{\r
 
-    \    \"empId\":1,\r
+    \    \"empId\":4,\r
 
-    \    \"empName\":\"Rohit\",\r
+    \    \"empName\":\"ram\",\r
 
-    \    \"empSalary\":2345678.00,\r
+    \    \"empSalary\":2345.00,\r
 
-    \    \"empUsername\":\"Rohit123\",\r
+    \    \"empUsername\":\"Ram123\",\r
 
-    \    \"empPassword\":\"Rohit@123\"\r
+    \    \"empPassword\":\"Ram@123\"\r
 
     }"
 order: 3000

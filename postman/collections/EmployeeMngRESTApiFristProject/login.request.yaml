@@ -1,6 +1,6 @@
 $kind: http-request
 url: localhost:2000/login?username=swapnil&password=swapnil123
-method: POST
+method: GET
 queryParams:
   username: swapnil
   password: swapnil123
