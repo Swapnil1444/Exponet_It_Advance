@@ -1,0 +1,19 @@
+$kind: http-request
+url: localhost:2222/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \     \"name\":\"swapnil\",\r
+
+    \    \"Dept\":\"CS\",\r
+
+    \    \"age\":20,\r
+
+    \    \"email\":\"swapnil@gmail.com\",\r
+
+    \    \"phone\":\"9309144435\"\r
+
+    }"
+order: 1000

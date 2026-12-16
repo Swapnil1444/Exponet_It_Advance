@@ -7,13 +7,13 @@ body:
   type: json
   content: "{\r
 
-    \    \"name\":\"Swapnil\",\r
+    \    \"name\":\"ram\",\r
 
-    \    \"username\":\"Swapnil1444\",\r
+    \    \"username\":\"ram123\",\r
 
-    \    \"password\":\"Swapnil@9309\",\r
+    \    \"password\":\"jram@134\",\r
 
-    \    \"empDept\":\"IT\"\r
+    \    \"empDept\":\"CSE\"\r
 
     }"
 order: 1000

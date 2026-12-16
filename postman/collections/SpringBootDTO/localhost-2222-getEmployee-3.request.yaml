@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:2222/getEmployee/3
+description: ""
+url: localhost:2222/getEmployee/3
+method: GET
+order: 2000
