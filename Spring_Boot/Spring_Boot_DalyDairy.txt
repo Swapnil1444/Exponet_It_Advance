@@ -14,3 +14,7 @@ Day 13- REST API - Introuction
 Day 14- Rest API - create api and postman to test api 
 Day 15- PathVerible and DTO-data transfer object -dto request and dto response 
 Day 16- DTO to used in project
+Day 17 - ModelMapper 3.2.8 version and spring startar validation 
+Day 18 - Object mapper vs model mapper | Spring data jpa - reposity hirechick and cradrepo
+Day 19- jpa repo : CRAD repos all methods 
+Day 20 -
