@@ -1,0 +1,31 @@
+$kind: http-request
+name: localhost:1111/resgister
+description: ""
+url: localhost:1111/resgister
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\":\"Swapnil\",\r
+
+    \    \"jobTitle\":\"Employee\",\r
+
+    \    \"department\":\"IT\",\r
+
+    \    \"email\":\"swapnil@gamil.com\",\r
+
+    \    \"age\":29,\r
+
+    \    \"empDOB\":\"2004-02-06\",\r
+
+    \    \"salary\":20000,\r
+
+    \    \"hireDate\":\"2027-12-11\",\r
+
+    \    \"managerName\":\"jayPatil\",\r
+
+    \    \"phone\":\"9309144435\"\r
+
+    }"
+order: 1000

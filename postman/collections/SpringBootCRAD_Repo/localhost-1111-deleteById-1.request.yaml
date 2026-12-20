@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:1111/deleteById/1
+description: ""
+url: localhost:1111/deleteById/1
+method: DELETE
+order: 7000

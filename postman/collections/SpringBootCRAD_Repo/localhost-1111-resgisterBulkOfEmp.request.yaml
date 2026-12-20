@@ -1,0 +1,87 @@
+$kind: http-request
+name: localhost:1111/resgisterBulkOfEmp
+description: ""
+url: localhost:1111/resgisterBulkOfEmp
+method: POST
+body:
+  type: json
+  content: "[\r
+
+    \    {\r
+
+    \    \"name\":\"Komal\",\r
+
+    \    \"jobTitle\":\"Employee\",\r
+
+    \    \"department\":\"CS\",\r
+
+    \    \"email\":\"Komal@gamil.com\",\r
+
+    \    \"age\":39,\r
+
+    \    \"empDOB\":\"2003-11-11\",\r
+
+    \    \"salary\":40000,\r
+
+    \    \"hireDate\":\"2028-12-11\",\r
+
+    \    \"managerName\":\"KomalPatil\",\r
+
+    \    \"phone\":\"8877144435\"\r
+
+    }\r
+
+    ,{\r
+
+    \    \"name\":\"Jay\",\r
+
+    \    \"jobTitle\":\"Employee\",\r
+
+    \    \"department\":\"Cs\",\r
+
+    \    \"email\":\"jay@gamil.com\",\r
+
+    \    \"age\":19,\r
+
+    \    \"empDOB\":\"2002-04-11\",\r
+
+    \    \"salary\":2240,\r
+
+    \    \"hireDate\":\"2028-12-11\",\r
+
+    \    \"managerName\":\"jayPatil\",\r
+
+    \    \"phone\":\"9876543210\"\r
+
+    }\r
+
+    ,\r
+
+    {\r
+
+    \    \"name\":\"Ashivani\",\r
+
+    \    \"jobTitle\":\"Employee\",\r
+
+    \    \"department\":\"IT\",\r
+
+    \    \"email\":\"Ashivini@gamil.com\",\r
+
+    \    \"age\":41,\r
+
+    \    \"empDOB\":\"2008-03-11\",\r
+
+    \    \"salary\":20000,\r
+
+    \    \"hireDate\":\"2027-12-11\",\r
+
+    \    \"managerName\":\"AshiviniPatil\",\r
+
+    \    \"phone\":\"9876543219\"\r
+
+    }\r
+
+    \r
+
+    ]"
+order: 3000

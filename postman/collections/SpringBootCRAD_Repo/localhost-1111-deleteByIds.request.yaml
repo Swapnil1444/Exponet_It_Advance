@@ -1,0 +1,9 @@
+$kind: http-request
+name: localhost:1111/deleteByIds
+description: ""
+url: localhost:1111/deleteByIds
+method: DELETE
+body:
+  type: json
+  content: "[2]"
+order: 8000

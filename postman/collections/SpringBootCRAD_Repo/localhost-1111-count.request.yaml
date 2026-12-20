@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:1111/count
+description: ""
+url: localhost:1111/count
+method: GET
+order: 5000
