@@ -7,6 +7,9 @@ import java.util.List;
 
 import org.modelmapper.ModelMapper;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
 import com.dto.EmployeeRequest;
@@ -26,6 +29,9 @@ public class EmployeeService {
 	@Autowired
 	private EmployeeRepo employeeRepo;
 
+	
+	//CRED repo methods 12
+	
 	public Employee addEmployee(@Valid EmployeeRequest employeeRequest) {
 		Employee emp = modelMapper.map(employeeRequest, Employee.class);
 		emp.setActive(true);
@@ -88,6 +94,27 @@ public class EmployeeService {
 		log.info("delete Employee By Id :"+id);
 	}
 	
+	//pagination and sorting repo methods
+	
+	public Iterable<Employee> getAllEmpByPageNoAndSize(int page){
+		
+	Pageable pageable= PageRequest.of(page, 5);
+		
+		return  employeeRepo.findAll(pageable);
+	}
+	
+	public Iterable<Employee> getEmployeeByAsedingOnName() {
+		
+		Sort sort= Sort.by("name").ascending().and(Sort.by("salary").descending());
+		return employeeRepo.findAll(sort);
+	}
+	
+	public Iterable<Employee> getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage(int page) {
+		
+		Pageable pageable= PageRequest.of(page, 5, Sort.by("salary").descending());
+		
+		return employeeRepo.findAll(pageable);
+	}
 	
 
 }

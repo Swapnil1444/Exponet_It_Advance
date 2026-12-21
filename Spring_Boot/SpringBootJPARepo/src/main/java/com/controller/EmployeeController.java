@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.dto.EmployeeRequest;
@@ -88,6 +89,23 @@ public class EmployeeController {
 	public String  deleteEmpById( @PathVariable("id") int id) {
 		employeeService.deleteEmp(id);
 		return "Delete Employee "+id;
+	}
+	
+	//pagiation and sorting 
+	
+	@GetMapping("/getAllEmployeeByPage")
+	public Iterable<Employee> getAllEmployeeByPage(@RequestParam("page") int page){
+		return employeeService.getAllEmpByPageNoAndSize(page);
+	}
+	
+	@GetMapping("/getEmployeeByAseOnName")
+	public Iterable<Employee> getAllEmployeeByAseName(){
+		return employeeService.getEmployeeByAsedingOnName();
+	}
+	
+	@GetMapping("/getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage")
+	public Iterable<Employee> getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage(@RequestParam("page") int page){
+		return employeeService.getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage(page);
 	}
 	
 }

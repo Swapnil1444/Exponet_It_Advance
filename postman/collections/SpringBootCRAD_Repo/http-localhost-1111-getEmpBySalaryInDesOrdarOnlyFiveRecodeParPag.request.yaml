@@ -1,0 +1,8 @@
+$kind: http-request
+name: http://localhost:1111/getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage
+description: ""
+url: http://localhost:1111/getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage?page=24
+method: GET
+queryParams:
+  page: "24"
+order: 15000

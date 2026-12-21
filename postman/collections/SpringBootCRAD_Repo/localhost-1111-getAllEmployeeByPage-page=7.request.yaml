@@ -1,0 +1,7 @@
+$kind: http-request
+name: localhost:1111/getAllEmployeeByPage?page=7
+url: localhost:1111/getAllEmployeeByPage?page=7
+method: GET
+queryParams:
+  page: "7"
+order: 13000
