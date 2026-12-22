@@ -18,4 +18,5 @@ Day 17 - ModelMapper 3.2.8 version and spring startar validation
 Day 18 - Object mapper vs model mapper | Spring data jpa - reposity hirechick and cradrepo
 Day 19- jpa repo : CRAD repos all methods 
 Day 20 -Pagination And Sorting 
-Day 21-
+Day 21-JPA Repo 
+Day 22-

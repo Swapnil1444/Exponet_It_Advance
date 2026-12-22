@@ -2,6 +2,7 @@ package com.service;
 
 import com.config.ModelMapperConfig;
 
+import java.time.LocalDate;
 import java.util.Iterator;
 import java.util.List;
 
@@ -11,6 +12,8 @@ import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 
 import com.dto.EmployeeRequest;
 import com.entity.Employee;
@@ -102,7 +105,7 @@ public class EmployeeService {
 		
 		return  employeeRepo.findAll(pageable);
 	}
-	
+	 
 	public Iterable<Employee> getEmployeeByAsedingOnName() {
 		
 		Sort sort= Sort.by("name").ascending().and(Sort.by("salary").descending());
@@ -114,6 +117,20 @@ public class EmployeeService {
 		Pageable pageable= PageRequest.of(page, 5, Sort.by("salary").descending());
 		
 		return employeeRepo.findAll(pageable);
+	}
+
+	public List<Employee> getEmployeeByName(String name) {
+		
+		return employeeRepo.findByName(name);
+	}
+
+	public Employee getEmpByEmail(String email) {
+		
+		return employeeRepo.findByEmail(email);
+	}
+	
+	public List<Employee> getEmployeeByHireDate(LocalDate sDate ,LocalDate lDate) {
+		return employeeRepo.getEmployeeByHireDate(sDate, lDate);
 	}
 	
 

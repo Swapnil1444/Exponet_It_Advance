@@ -1,0 +1,8 @@
+$kind: http-request
+name: localhost:1111/getEmpByEmail
+description: ""
+url: localhost:1111/getEmpByEmail?email=swapnil@gmail.com
+method: GET
+queryParams:
+  email: swapnil@gmail.com
+order: 17000

@@ -1,5 +1,6 @@
 package com.controller;
 
+import java.time.LocalDate;
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -106,6 +107,24 @@ public class EmployeeController {
 	@GetMapping("/getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage")
 	public Iterable<Employee> getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage(@RequestParam("page") int page){
 		return employeeService.getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage(page);
+	}
+	
+	
+	//jpa repo 
+	
+	@GetMapping("/getEmpByName")
+	public List<Employee> getEmployeeByName(@RequestParam("name") String name) {
+		return employeeService.getEmployeeByName(name);
+	}
+	
+	@GetMapping("/getEmpByEmail")
+	public Employee getEmployeeByEmail(@RequestParam("email") String email) {
+		return  employeeService.getEmpByEmail(email);
+	}
+	
+	@GetMapping("/getEmpByHireDate")
+	public List<Employee> getLiatOfEmployeeByHireDate(@RequestParam("sDate") LocalDate sDate ,@RequestParam("lDate") LocalDate lDate){
+		return employeeService.getEmployeeByHireDate(sDate, lDate);
 	}
 	
 }
