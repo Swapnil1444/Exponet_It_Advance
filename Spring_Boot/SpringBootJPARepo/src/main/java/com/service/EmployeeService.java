@@ -3,6 +3,7 @@ package com.service;
 import com.config.ModelMapperConfig;
 
 import java.time.LocalDate;
+import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
@@ -16,9 +17,11 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
 import com.dto.EmployeeRequest;
+import com.dto.EmployeeResponce;
 import com.entity.Employee;
 import com.repo.EmployeeRepo;
 
+import jakarta.transaction.Transactional;
 import jakarta.validation.Valid;
 import lombok.extern.slf4j.Slf4j;
 
@@ -32,9 +35,8 @@ public class EmployeeService {
 	@Autowired
 	private EmployeeRepo employeeRepo;
 
-	
-	//CRED repo methods 12
-	
+	// CRED repo methods 12
+
 	public Employee addEmployee(@Valid EmployeeRequest employeeRequest) {
 		Employee emp = modelMapper.map(employeeRequest, Employee.class);
 		emp.setActive(true);
@@ -54,84 +56,114 @@ public class EmployeeService {
 	public List<Employee> getEmployeesByIds(List<Integer> ist) {
 		return (List<Employee>) employeeRepo.findAllById(ist);
 	}
-	
-	public  List<Employee> getAllEmployee() {
+
+	public List<Employee> getAllEmployee() {
 		return (List<Employee>) employeeRepo.findAll();
 	}
-	
+
 	public void deleteById(int id) {
 		employeeRepo.deleteById(id);
-		log.info("Delete Employee id:"+id);
+		log.info("Delete Employee id:" + id);
 	}
-	
+
 	public void deleteEmp(int id) {
 		employeeRepo.delete(getEmployeeById(id));
-		log.info("Delete Employee id:"+id);
+		log.info("Delete Employee id:" + id);
 	}
 
 	public void deleteEmpByIds(List<Integer> ist) {
 		employeeRepo.deleteAllById(ist);
-		log.info("Delete Employee id:"+ist);
+		log.info("Delete Employee id:" + ist);
 	}
-	
+
 	public void deleteByIds(List<Integer> ids) {
 		employeeRepo.deleteAll(getEmployeesByIds(ids));
-		log.info("Delete Employee id:"+ids);
+		log.info("Delete Employee id:" + ids);
 	}
-	
+
 	public void deleteAll() {
 		employeeRepo.deleteAll();
 		log.info("Delete All Employee :");
 	}
-	
+
 	public long count() {
 		return employeeRepo.count();
 	}
-	
-	public boolean checkEmployee( int id) {
+
+	public boolean checkEmployee(int id) {
 		return employeeRepo.existsById(id);
 	}
-	
+
 	public void getDeleteById(int id) {
 		employeeRepo.delete(getEmployeeById(id));
-		log.info("delete Employee By Id :"+id);
+		log.info("delete Employee By Id :" + id);
 	}
-	
-	//pagination and sorting repo methods
-	
-	public Iterable<Employee> getAllEmpByPageNoAndSize(int page){
-		
-	Pageable pageable= PageRequest.of(page, 5);
-		
-		return  employeeRepo.findAll(pageable);
+
+	// pagination and sorting repo methods
+
+	public Iterable<Employee> getAllEmpByPageNoAndSize(int page) {
+
+		Pageable pageable = PageRequest.of(page, 5);
+
+		return employeeRepo.findAll(pageable);
 	}
-	 
+
 	public Iterable<Employee> getEmployeeByAsedingOnName() {
-		
-		Sort sort= Sort.by("name").ascending().and(Sort.by("salary").descending());
+
+		Sort sort = Sort.by("name").ascending().and(Sort.by("salary").descending());
 		return employeeRepo.findAll(sort);
 	}
-	
+
 	public Iterable<Employee> getEmpBySalaryInDesOrdarOnlyFiveRecodeParPage(int page) {
-		
-		Pageable pageable= PageRequest.of(page, 5, Sort.by("salary").descending());
-		
+
+		Pageable pageable = PageRequest.of(page, 5, Sort.by("salary").descending());
+
 		return employeeRepo.findAll(pageable);
 	}
 
 	public List<Employee> getEmployeeByName(String name) {
-		
+
 		return employeeRepo.findByName(name);
 	}
 
 	public Employee getEmpByEmail(String email) {
-		
+
 		return employeeRepo.findByEmail(email);
 	}
-	
-	public List<Employee> getEmployeeByHireDate(LocalDate sDate ,LocalDate lDate) {
+
+	public List<Employee> getEmployeeByHireDate(LocalDate sDate, LocalDate lDate) {
 		return employeeRepo.getEmployeeByHireDate(sDate, lDate);
 	}
-	
 
+	@Transactional
+	public int updateEmployeeAgeById(int age, int id) {
+
+		return employeeRepo.updateEmployeeAgeById(age, id);
+	}
+
+	public List<Employee> getEmployeeBySalary(double min, double max) {
+		return employeeRepo.getEmpBySalary(min, max);
+	}
+
+	public List<EmployeeResponce> getEmployeeByNameUseLike(String name) {
+		List<Employee> empList = employeeRepo.searchEmpByName(name);
+		
+		
+		List<EmployeeResponce> rspList = new ArrayList<>();
+		
+	
+		for (Employee emp : empList) {
+			//System.out.println(emp);
+			rspList.add(modelMapper.map(emp, EmployeeResponce.class));
+		}
+		return rspList;
+	}
+	
+//	public  List<Employee> getEmpByEntity(List<Employee> empList) {
+//		return null;
+//	}
+
+	
+	
+	
 }

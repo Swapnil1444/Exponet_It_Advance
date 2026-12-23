@@ -1,0 +1,11 @@
+$kind: http-request
+name: localhost:1111/serachEmployeeByName
+description: ""
+url: localhost:1111/serachEmployeeByName?name=s
+method: GET
+queryParams:
+  - key: name
+    value: s
+    disabled: false
+    description: ""
+order: 21000

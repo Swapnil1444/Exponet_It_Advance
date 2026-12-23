@@ -11,8 +11,10 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.service.annotation.PutExchange;
 
 import com.dto.EmployeeRequest;
+import com.dto.EmployeeResponce;
 import com.entity.Employee;
 import com.service.EmployeeService;
 
@@ -125,6 +127,26 @@ public class EmployeeController {
 	@GetMapping("/getEmpByHireDate")
 	public List<Employee> getLiatOfEmployeeByHireDate(@RequestParam("sDate") LocalDate sDate ,@RequestParam("lDate") LocalDate lDate){
 		return employeeService.getEmployeeByHireDate(sDate, lDate);
+	}
+	
+	
+	@PutExchange("/updateEmployeeAgeById/{age}/{id}")
+	public int updateEmployee(@PathVariable("age") int age ,@PathVariable("id") int id)
+	{
+		return employeeService.updateEmployeeAgeById(age,id);
+	}
+	
+	
+	@GetMapping("/getEmpBySalary")
+	public List<Employee> getEmpBySalary(@RequestParam("min") double min 
+			,@RequestParam("max") double max){
+		return employeeService.getEmployeeBySalary(min,max);
+	}
+	
+	@GetMapping("/serachEmployeeByName")
+	public List<EmployeeResponce> getEmployeeByNameUseLike(@RequestParam("name") String name)
+	{
+		return employeeService.getEmployeeByNameUseLike(name);
 	}
 	
 }

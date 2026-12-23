@@ -1,0 +1,9 @@
+$kind: http-request
+name: localhost:1111/updateEmployee/20/33
+description: ""
+url: localhost:1111/updateEmployeeAgeById/20/33
+method: PUT
+body:
+  type: json
+  content: ""
+order: 19000

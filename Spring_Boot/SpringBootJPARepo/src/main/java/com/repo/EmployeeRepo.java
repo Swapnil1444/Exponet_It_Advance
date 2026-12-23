@@ -4,6 +4,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.CrudRepository;
 import org.springframework.data.repository.PagingAndSortingRepository;
@@ -22,9 +23,27 @@ public interface EmployeeRepo extends JpaRepository<Employee, Integer>// CrudRep
 
 	
 	//select * from Employee where hireDate< "" or hireDate > "";
+	
 	@Query("SELECT e FROM Employee e WHERE e.hireDate< :sdate or e.hireDate > :ldate ")
 	public List<Employee> getEmployeeByHireDate(@Param("sdate") LocalDate sdate,@Param("ldate") LocalDate ldate);
 
+	
+	@Modifying //to use the modify operation enable to Query by defult only select
+	@Query("UPDATE Employee e SET "
+			+ "e.age = :upAge WHERE e.id= :id")
+	public int updateEmployeeAgeById(@Param("upAge") int age ,@Param("id") int id);
+	
+	
+	//select * from employee where salary between 20000 and 60000;
+	@Query(value =  "select * from employee where salary between :min and :max" ,nativeQuery = true)
+	public List<Employee> getEmpBySalary(@Param("min") double min ,@Param("max") double max);
+	
+	
+//	select * from employee where name like's%';
+	@Query("SELECT e FROM Employee e WHERE e.name LIKE :name%")
+	public List<Employee> searchEmpByName(@Param ("name") String name);
+	
+	
 }
 
 
