@@ -1,15 +1,9 @@
 $kind: http-request
 name: localhost:1111/getEmpBySalary
 description: ""
-url: localhost:1111/getEmpBySalary?min=20000&max=50000
+url: localhost:1111/api/v1/employee/getEmpBySalary?min=20000&max=50000
 method: GET
 queryParams:
-  - key: min
-    value: "20000"
-    disabled: false
-    description: ""
-  - key: max
-    value: "50000"
-    disabled: false
-    description: ""
+  min: "20000"
+  max: "50000"
 order: 20000

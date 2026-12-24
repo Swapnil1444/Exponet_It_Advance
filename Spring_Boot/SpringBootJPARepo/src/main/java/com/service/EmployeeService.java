@@ -49,8 +49,10 @@ public class EmployeeService {
 		employeeRepo.saveAll(empList);
 	}
 
-	public Employee getEmployeeById(int id) {
-		return employeeRepo.findById(id).orElseThrow();
+	public EmployeeResponce getEmployeeById(int id) {
+
+		return modelMapper.map(employeeRepo.getById(id), EmployeeResponce.class);
+
 	}
 
 	public List<Employee> getEmployeesByIds(List<Integer> ist) {
@@ -67,7 +69,7 @@ public class EmployeeService {
 	}
 
 	public void deleteEmp(int id) {
-		employeeRepo.delete(getEmployeeById(id));
+	//	employeeRepo.delete(getEmployeeById(id));
 		log.info("Delete Employee id:" + id);
 	}
 
@@ -95,7 +97,7 @@ public class EmployeeService {
 	}
 
 	public void getDeleteById(int id) {
-		employeeRepo.delete(getEmployeeById(id));
+		//employeeRepo.delete(getEmployeeById(id));
 		log.info("delete Employee By Id :" + id);
 	}
 
@@ -147,23 +149,18 @@ public class EmployeeService {
 
 	public List<EmployeeResponce> getEmployeeByNameUseLike(String name) {
 		List<Employee> empList = employeeRepo.searchEmpByName(name);
-		
-		
+
 		List<EmployeeResponce> rspList = new ArrayList<>();
-		
-	
+
 		for (Employee emp : empList) {
-			//System.out.println(emp);
+			// System.out.println(emp);
 			rspList.add(modelMapper.map(emp, EmployeeResponce.class));
 		}
 		return rspList;
 	}
-	
+
 //	public  List<Employee> getEmpByEntity(List<Employee> empList) {
 //		return null;
 //	}
 
-	
-	
-	
 }

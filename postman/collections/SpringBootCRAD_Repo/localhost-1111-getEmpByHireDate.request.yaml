@@ -1,15 +1,9 @@
 $kind: http-request
 name: localhost:1111/getEmpByHireDate
 description: ""
-url: localhost:1111/getEmpByHireDate?sDate=2023-04-11&lDate=2026-05-10
+url: localhost:1111/api/v1/employee/getEmpByHireDate?sDate=2023-04-11&lDate=2026-05-10
 method: GET
 queryParams:
-  - key: sDate
-    value: 2023-04-11
-    disabled: false
-    description: ""
-  - key: lDate
-    value: 2026-05-10
-    disabled: false
-    description: ""
+  sDate: 2023-04-11
+  lDate: 2026-05-10
 order: 18000

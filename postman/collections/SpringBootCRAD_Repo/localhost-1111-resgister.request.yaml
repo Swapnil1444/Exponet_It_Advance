@@ -1,7 +1,7 @@
 $kind: http-request
 name: localhost:1111/resgister
 description: ""
-url: localhost:1111/resgister
+url: localhost:1111/api/v1/employee/resgister
 method: POST
 body:
   type: json
