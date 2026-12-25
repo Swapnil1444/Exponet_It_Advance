@@ -9,6 +9,9 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 public class EmployeeResponce {
 	
+	private int id;
+	private String username;
+	private String password;
 	private String name;
 	private String jobTitle;
 	private String department;

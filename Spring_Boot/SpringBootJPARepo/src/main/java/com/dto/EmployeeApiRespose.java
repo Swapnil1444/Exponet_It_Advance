@@ -11,16 +11,18 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class EmployeeApiRespose {
+public class EmployeeApiRespose<T> {
    
 	public boolean success;
 	
 	public String msg;
 	
-	public EmployeeResponce data;
+	public T data;
 	
 	public LocalDateTime timeStamp;
 	
 	public int statusCode;
+	
+	public String url;
 	
 }

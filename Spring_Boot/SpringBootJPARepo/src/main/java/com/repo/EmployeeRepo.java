@@ -43,7 +43,13 @@ public interface EmployeeRepo extends JpaRepository<Employee, Integer>// CrudRep
 	@Query("SELECT e FROM Employee e WHERE e.name LIKE :name%")
 	public List<Employee> searchEmpByName(@Param ("name") String name);
 	
+	public boolean existsByName(String name);
+	public boolean existsByEmail(String email);
+	public boolean existsByPhone(String phone);
 	
+	//SELECT * FROM Employee WHERE email= "SwapnilSupekar9309@gmail.com" and password= "Swapnil@9309";
+	@Query("SELECT e FROM Employee e WHERE e.email= :uEmail AND e.password= :uPassword ")
+	public Employee loginByEmailAndPassword(@Param("uEmail") String email, @Param("uPassword") String password);
 }
 
 

@@ -19,6 +19,9 @@ import org.springframework.web.bind.annotation.RequestParam;
 import com.dto.EmployeeRequest;
 import com.dto.EmployeeResponce;
 import com.entity.Employee;
+import com.exception.DublicateteRecordException;
+import com.exception.InvalidInputException;
+import com.exception.ResoursNotFoundException;
 import com.repo.EmployeeRepo;
 
 import jakarta.transaction.Transactional;
@@ -38,7 +41,21 @@ public class EmployeeService {
 	// CRED repo methods 12
 
 	public Employee addEmployee(@Valid EmployeeRequest employeeRequest) {
+
+		if (employeeRepo.existsByName(employeeRequest.getName())) {
+			log.debug("Employee Name Allreday Exsting..");
+			throw new DublicateteRecordException(employeeRequest.getName() + " Employee name Allreday Existing..!");
+		}
+		if (employeeRepo.existsByEmail(employeeRequest.getEmail())) {
+
+			throw new DublicateteRecordException("Dublicate Email Address " + employeeRequest.getEmail());
+		}
+		if (employeeRepo.existsByPhone(employeeRequest.getPhone())) {
+			throw new DublicateteRecordException("Dublicate Phone Number " + employeeRequest.getPhone());
+		}
+
 		Employee emp = modelMapper.map(employeeRequest, Employee.class);
+
 		emp.setActive(true);
 		log.info("Employee: " + emp);
 		return employeeRepo.save(emp);
@@ -50,6 +67,11 @@ public class EmployeeService {
 	}
 
 	public EmployeeResponce getEmployeeById(int id) {
+
+		if (!employeeRepo.existsById(id)) {
+			log.error("{} this Employee not found", id);
+			throw new ResoursNotFoundException("Employee Not Found This Id:" + id);
+		}
 
 		return modelMapper.map(employeeRepo.getById(id), EmployeeResponce.class);
 
@@ -64,12 +86,16 @@ public class EmployeeService {
 	}
 
 	public void deleteById(int id) {
+		if (!employeeRepo.existsById(id)) {
+			log.error("{} this Employee not found", id);
+			throw new ResoursNotFoundException(id + " this Employee not Found..!");
+		}
 		employeeRepo.deleteById(id);
 		log.info("Delete Employee id:" + id);
 	}
 
 	public void deleteEmp(int id) {
-	//	employeeRepo.delete(getEmployeeById(id));
+		// employeeRepo.delete(getEmployeeById(id));
 		log.info("Delete Employee id:" + id);
 	}
 
@@ -97,7 +123,7 @@ public class EmployeeService {
 	}
 
 	public void getDeleteById(int id) {
-		//employeeRepo.delete(getEmployeeById(id));
+		// employeeRepo.delete(getEmployeeById(id));
 		log.info("delete Employee By Id :" + id);
 	}
 
@@ -139,11 +165,12 @@ public class EmployeeService {
 
 	@Transactional
 	public int updateEmployeeAgeById(int age, int id) {
-
+         
 		return employeeRepo.updateEmployeeAgeById(age, id);
 	}
 
 	public List<Employee> getEmployeeBySalary(double min, double max) {
+
 		return employeeRepo.getEmpBySalary(min, max);
 	}
 
@@ -157,6 +184,18 @@ public class EmployeeService {
 			rspList.add(modelMapper.map(emp, EmployeeResponce.class));
 		}
 		return rspList;
+	}
+
+	public EmployeeResponce login(String email, String password) {
+
+		if (!employeeRepo.existsByEmail(email.trim())) {
+			throw new InvalidInputException("User Not Found In This Email:" + email);
+		}
+		Employee emp = employeeRepo.loginByEmailAndPassword(email, password);
+		if (emp == null) {
+			throw new InvalidInputException("Incareect Password..");
+		}
+		return modelMapper.map(emp, EmployeeResponce.class);
 	}
 
 //	public  List<Employee> getEmpByEntity(List<Employee> empList) {

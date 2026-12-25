@@ -5,5 +5,5 @@ url: localhost:1111/deleteByIdsAndEntity
 method: DELETE
 body:
   type: json
-  content: "[4,5]"
+  content: "[4,5,99,199]"
 order: 9000

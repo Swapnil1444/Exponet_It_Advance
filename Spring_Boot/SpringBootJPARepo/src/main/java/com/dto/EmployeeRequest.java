@@ -18,7 +18,12 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 public class EmployeeRequest {
 	
-	@NotBlank(message = "name are most be Requed")
+	@NotBlank(message = "Blank Username are most be requed")
+	private String username;
+	@NotBlank(message = "Blank Password are most be requed")
+	private String password;
+	
+	@NotBlank(message = "Blank name are most be Requed")
     private String name;
 	@NotBlank(message = "Job Titale are most be Requed")
     private String jobTitle;

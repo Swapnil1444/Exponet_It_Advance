@@ -1,7 +1,7 @@
 $kind: http-request
 name: localhost:1111/updateEmployee/20/33
 description: ""
-url: localhost:1111/updateEmployeeAgeById/20/33
+url: localhost:1111/api/v1/employee/updateEmployeeAgeById/20/33
 method: PUT
 body:
   type: json

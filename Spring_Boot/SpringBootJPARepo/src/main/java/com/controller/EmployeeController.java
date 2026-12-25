@@ -149,5 +149,12 @@ public class EmployeeController {
 	public List<EmployeeResponce> getEmployeeByNameUseLike(@RequestParam("name") String name) {
 		return employeeService.getEmployeeByNameUseLike(name);
 	}
+	
+	@GetMapping("/login")
+	public ResponseEntity<EmployeeApiRespose> login(@Valid @RequestParam("email") String email, @RequestParam("password") String password){
+	
+		return new ResponseEntity<EmployeeApiRespose>( EmployeeApiRespose.builder().data(employeeService.login(email, password))
+				.timeStamp(LocalDateTime.now()).msg("login successfull").success(true).build() , HttpStatus.OK);
+	}
 
 }

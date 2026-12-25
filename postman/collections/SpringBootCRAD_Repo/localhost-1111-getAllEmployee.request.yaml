@@ -1,6 +1,6 @@
 $kind: http-request
 name: localhost:1111/getAllEmployee
 description: ""
-url: localhost:1111/getAllEmployee
+url: localhost:1111/api/v1/employee/getAllEmployee
 method: GET
 order: 6000

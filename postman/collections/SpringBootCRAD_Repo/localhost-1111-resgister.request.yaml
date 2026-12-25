@@ -7,19 +7,23 @@ body:
   type: json
   content: "{\r
 
-    \    \"name\":\"Swapnil\",\r
+    \    \"username\":\"swapnil9309\",\r
+
+    \    \"password\":\"swapnil@9309\",\r
+
+    \    \"name\":\"Swapnil Supekar \",\r
 
     \    \"jobTitle\":\"Employee\",\r
 
     \    \"department\":\"IT\",\r
 
-    \    \"email\":\"swapnil@gamil.com\",\r
+    \    \"email\":\"Swapnilsupekar9309@gmail.com\",\r
 
-    \    \"age\":29,\r
+    \    \"age\":21,\r
 
     \    \"empDOB\":\"2004-02-06\",\r
 
-    \    \"salary\":20000,\r
+    \    \"salary\":990000,\r
 
     \    \"hireDate\":\"2027-12-11\",\r
 

@@ -1,9 +1,9 @@
 $kind: http-request
 name: localhost:1111/getBulkOfEmployeeById
 description: ""
-url: localhost:1111/getBulkOfEmployeeById
+url: localhost:1111/api/v1/employee/getBulkOfEmployeeById
 method: GET
 body:
   type: json
-  content: "[1,2,4]"
+  content: "[1,2,4,222,18]"
 order: 4000

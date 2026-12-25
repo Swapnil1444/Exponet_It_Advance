@@ -1,0 +1,9 @@
+$kind: http-request
+name: localhost:1111/api/v1/employee/resgister
+description: ""
+url: localhost:1111/api/v1/employee/resgister
+method: POST
+body:
+  type: json
+  content: ""
+order: 23000

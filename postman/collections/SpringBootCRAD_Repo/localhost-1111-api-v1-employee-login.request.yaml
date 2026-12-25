@@ -1,0 +1,19 @@
+$kind: http-request
+name: localhost:1111/api/v1/employee/login
+description: ""
+url: localhost:1111/api/v1/employee/login?email=Swapnilsupekar9309@gmail.com&password=Swapnil@9309
+method: GET
+queryParams:
+  - key: email
+    value: Swapnilsupekar9309@gmail.com
+    disabled: false
+    description: ""
+  - key: password
+    value: Swapnil@9309
+    disabled: false
+    description: ""
+  - key: ""
+    value: ""
+    disabled: true
+    description: ""
+order: 22000

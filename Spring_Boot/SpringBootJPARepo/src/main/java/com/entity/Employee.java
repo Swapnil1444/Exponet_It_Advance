@@ -19,6 +19,8 @@ public class Employee {
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private int id;
 	
+	private String username;
+	private String password;
     private String name;
     private String jobTitle;
     private String department;
@@ -30,4 +32,5 @@ public class Employee {
     private String managerName;
     private boolean isActive;
     private String phone;
+    
 }

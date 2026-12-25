@@ -21,4 +21,4 @@ Day 20 -Pagination And Sorting
 Day 21-JPA Repo :
 Day 22-JPA repo :@Query ,@Modifying ,native Query ,@Transactional 
 Day 23- http status code ,resposeEntity , ApiRespose how to send ,
-Day 24- exception handling :@RestCongtrollerAdiver 
+Day 24- exception handling :@RestControllerAdvice ,@ExceptionHandler ,GlobalExceptionHandler
