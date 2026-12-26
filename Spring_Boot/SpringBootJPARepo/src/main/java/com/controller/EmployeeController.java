@@ -24,17 +24,24 @@ import com.dto.EmployeeResponce;
 import com.entity.Employee;
 import com.service.EmployeeService;
 
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.responses.ApiResponse;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import lombok.extern.slf4j.Slf4j;
 
 @Slf4j
 @RestController
 @RequestMapping("/api/v1/employee")
+@Tag(name = "Employee Controller", description = "Employee Controller to Profrom CRAD opretion")
 public class EmployeeController {
 
 	@Autowired
 	private EmployeeService employeeService;
 
+	@Operation(description = "Add Employee", summary = "add employee on database using this api", responses = {
+			@ApiResponse(responseCode = "201", description = "Employee Register"),
+			@ApiResponse(responseCode = "404", description = "Bead Request") })
 	@PostMapping("/resgister")
 	public ResponseEntity resgisterEmployee(@Valid @RequestBody EmployeeRequest employeeRequest) {
 		log.info("Employee Add:" + employeeRequest);
@@ -47,11 +54,14 @@ public class EmployeeController {
 		employeeService.saveBulakOfEmp(eList);
 	}
 
+	@Operation(description = "Get Employee By Id", summary = "get Employee Using the Employee Id", responses = {
+			@ApiResponse(responseCode = "200", description = "Ok"),
+			@ApiResponse(responseCode = "404", description = "Not Found") })
 	@GetMapping("/getEmp/{id}")
 	public ResponseEntity<EmployeeApiRespose> getEmpById(@PathVariable("id") int id) {
-		EmployeeApiRespose empApiRes = EmployeeApiRespose.builder().data(employeeService.getEmployeeById(id)).msg("get Employee Successfully")
-		                            .success(true).statusCode(201).timeStamp(LocalDateTime.now()).build();
-		return new ResponseEntity<EmployeeApiRespose>(empApiRes,HttpStatus.OK) ;
+		EmployeeApiRespose empApiRes = EmployeeApiRespose.builder().data(employeeService.getEmployeeById(id))
+				.msg("get Employee Successfully").success(true).statusCode(201).timeStamp(LocalDateTime.now()).build();
+		return new ResponseEntity<EmployeeApiRespose>(empApiRes, HttpStatus.OK);
 	}
 
 	@GetMapping("/getBulkOfEmployeeById")
@@ -149,12 +159,15 @@ public class EmployeeController {
 	public List<EmployeeResponce> getEmployeeByNameUseLike(@RequestParam("name") String name) {
 		return employeeService.getEmployeeByNameUseLike(name);
 	}
-	
+
 	@GetMapping("/login")
-	public ResponseEntity<EmployeeApiRespose> login(@Valid @RequestParam("email") String email, @RequestParam("password") String password){
-	
-		return new ResponseEntity<EmployeeApiRespose>( EmployeeApiRespose.builder().data(employeeService.login(email, password))
-				.timeStamp(LocalDateTime.now()).msg("login successfull").success(true).build() , HttpStatus.OK);
+	public ResponseEntity<EmployeeApiRespose> login(@Valid @RequestParam("email") String email,
+			@RequestParam("password") String password) {
+
+		return new ResponseEntity<EmployeeApiRespose>(
+				EmployeeApiRespose.builder().data(employeeService.login(email, password)).timeStamp(LocalDateTime.now())
+						.msg("login successfull").success(true).build(),
+				HttpStatus.OK);
 	}
 
 }

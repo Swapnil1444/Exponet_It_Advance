@@ -1,15 +1,15 @@
 $kind: http-request
 name: localhost:1111/api/v1/employee/login
 description: ""
-url: localhost:1111/api/v1/employee/login?email=Swapnilsupekar9309@gmail.com&password=Swapnil@9309
+url: localhost:1111/api/v1/employee/login?email=Komal@gmail.com&password=Komal123
 method: GET
 queryParams:
   - key: email
-    value: Swapnilsupekar9309@gmail.com
+    value: Komal@gmail.com
     disabled: false
     description: ""
   - key: password
-    value: Swapnil@9309
+    value: Komal123
     disabled: false
     description: ""
   - key: ""
