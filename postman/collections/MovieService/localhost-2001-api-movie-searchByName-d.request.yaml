@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:2001/api/movie/searchByName/d
+description: ""
+url: localhost:2001/api/movie/searchByName/a
+method: GET
+order: 4000

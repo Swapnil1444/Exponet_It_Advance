@@ -26,4 +26,4 @@ Day 25- SpringDoc -opneApi : http://localhost:1111/swagger-ui/index.html ,@Tag ,
 Day 26-Email Sending : how to use , property set ,
 Day 27- mail sending code 
 Day 28- spring profile ,@profile 
-Day 29- 
+Day 29- third party API / Distributed System : rest Template -all method ,sync vs async

@@ -1,0 +1,37 @@
+$kind: http-request
+name: localhost:2001/api/movie/add
+description: ""
+url: localhost:2001/api/movie/add
+method: POST
+body:
+  type: json
+  content: "  {\r
+
+    \    \"movieName\": \"Brahmastra\",\r
+
+    \    \"director\": \"Ayan Mukerji\",\r
+
+    \    \"actor\": \"Ranbir Kapoor\",\r
+
+    \    \"actress\": \"Alia Bhatt\",\r
+
+    \    \"genre\": \"Fantasy Adventure\",\r
+
+    \    \"language\": \"Hindi\",\r
+
+    \    \"releaseDate\": \"2022-09-09\",\r
+
+    \    \"duration\": 167,\r
+
+    \    \"rating\": 5.6,\r
+
+    \    \"budget\": 4100000000,\r
+
+    \    \"collection\": 4300000000,\r
+
+    \    \"description\": \"A young man discovers his connection to a powerful weapon.\",\r
+
+    \    \"available\": true\r
+
+    \  }"
+order: 1000
