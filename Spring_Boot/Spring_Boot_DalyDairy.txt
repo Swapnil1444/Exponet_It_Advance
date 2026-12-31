@@ -25,5 +25,5 @@ Day 24- exception handling :@RestControllerAdvice ,@ExceptionHandler ,GlobalExce
 Day 25- SpringDoc -opneApi : http://localhost:1111/swagger-ui/index.html ,@Tag ,@Operation,@ApiResponse,@Schema,
 Day 26-Email Sending : how to use , property set ,
 Day 27- mail sending code 
-Day 28- spring profile
-Day 29- Third party 
+Day 28- spring profile ,@profile 
+Day 29- 

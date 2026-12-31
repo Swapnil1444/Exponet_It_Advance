@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:2003/pay
+description: ""
+url: localhost:2003/pay
+method: GET
+order: 1000
