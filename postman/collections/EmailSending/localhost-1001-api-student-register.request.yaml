@@ -1,0 +1,19 @@
+$kind: http-request
+name: localhost:1001/api/student/register
+description: ""
+url: localhost:1002/api/student/register?to=swapnilsupekar9309@gamil.com&subject=register&text=register successfull
+method: GET
+queryParams:
+  - key: to
+    value: swapnilsupekar9309@gamil.com
+    disabled: false
+    description: ""
+  - key: subject
+    value: register
+    disabled: false
+    description: ""
+  - key: text
+    value: register successfull
+    disabled: false
+    description: ""
+order: 1000

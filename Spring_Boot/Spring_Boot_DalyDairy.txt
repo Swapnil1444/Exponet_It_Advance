@@ -12,14 +12,18 @@ Day 11- Spring boot :Logging to add practical to show pattern and file logger an
 Day 12- spring boot : loggine -roling best appender
 Day 13- REST API - Introuction
 Day 14- Rest API - create api and postman to test api 
-Day 15- PathVerible and DTO-data transfer object -dto request and dto response 
-Day 16- DTO to used in project
+Day 15- @PathVariable vs @RequestParam and DTO-data transfer object -dto request and dto response 
+Day 16- DTO to used in project 
 Day 17 - ModelMapper 3.2.8 version and spring startar validation 
 Day 18 - Object mapper vs model mapper | Spring data jpa - reposity hirechick and cradrepo
 Day 19- jpa repo : CRAD repos all methods 
-Day 20 -Pagination And Sorting 
-Day 21-JPA Repo :
+Day 20 -Pagination And Sorting and all methods
+Day 21-JPA Repo : 
 Day 22-JPA repo :@Query ,@Modifying ,native Query ,@Transactional 
 Day 23- http status code ,resposeEntity , ApiRespose how to send ,
 Day 24- exception handling :@RestControllerAdvice ,@ExceptionHandler ,GlobalExceptionHandler
 Day 25- SpringDoc -opneApi : http://localhost:1111/swagger-ui/index.html ,@Tag ,@Operation,@ApiResponse,@Schema,
+Day 26-Email Sending : how to use , property set ,
+Day 27- mail sending code 
+Day 28- spring profile
+Day 29- Third party 

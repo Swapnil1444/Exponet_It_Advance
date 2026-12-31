@@ -1,0 +1,10 @@
+$kind: http-request
+name: localhost:1002/api/student/AddStudent
+description: ""
+url: localhost:1002/api/student/AddStudent?to=swapnilsupekar9309@gamil.com&subject=register&text=register successfull
+method: GET
+queryParams:
+  to: swapnilsupekar9309@gamil.com
+  subject: register
+  text: register successfull
+order: 2000

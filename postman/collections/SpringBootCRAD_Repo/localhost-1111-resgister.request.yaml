@@ -7,29 +7,29 @@ body:
   type: json
   content: "{\r
 
-    \    \"username\":\"swapnil9309\",\r
+    \    \"username\":\"Koma;9309\",\r
 
-    \    \"password\":\"swapnil@9309\",\r
+    \    \"password\":\"Komal123\",\r
 
-    \    \"name\":\"Swapnil Supekar \",\r
+    \    \"name\":\"Komal\",\r
 
     \    \"jobTitle\":\"Employee\",\r
 
-    \    \"department\":\"IT\",\r
+    \    \"department\":\"Cs\",\r
 
-    \    \"email\":\"Swapnilsupekar9309@gmail.com\",\r
+    \    \"email\":\"Komal@gmail.com\",\r
 
     \    \"age\":21,\r
 
-    \    \"empDOB\":\"2004-02-06\",\r
+    \    \"empDOB\":\"2001-03-13\",\r
 
-    \    \"salary\":990000,\r
+    \    \"salary\":9900,\r
 
-    \    \"hireDate\":\"2027-12-11\",\r
+    \    \"hireDate\":\"2026-12-29\",\r
 
-    \    \"managerName\":\"jayPatil\",\r
+    \    \"managerName\":\"jPatil\",\r
 
-    \    \"phone\":\"9309144435\"\r
+    \    \"phone\":\"9876543211\"\r
 
     }"
 order: 1000

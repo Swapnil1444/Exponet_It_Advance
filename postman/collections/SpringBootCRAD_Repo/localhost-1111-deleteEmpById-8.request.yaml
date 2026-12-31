@@ -1,6 +1,6 @@
 $kind: http-request
 name: localhost:1111/deleteEmpById/8
 description: ""
-url: localhost:1111/deleteEmpById/9
+url: localhost:1111/api/v1/employee/deleteEmpById/1
 method: DELETE
 order: 12000
