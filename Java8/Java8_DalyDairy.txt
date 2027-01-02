@@ -1,0 +1,2 @@
+Day 1- Java 8 : all features - default and static method in interface
+Day 2-
