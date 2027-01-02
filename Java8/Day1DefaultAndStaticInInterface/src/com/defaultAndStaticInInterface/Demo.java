@@ -1,6 +1,6 @@
-package com.defaultInInterface;
+package com.defaultAndStaticInInterface;
 
-public class Demo implements  Vahical{
+public class Demo implements  Vahical ,I1,I2{
 	public static void main(String[] args) {
 		System.out.println("hello");
 		
@@ -8,7 +8,12 @@ public class Demo implements  Vahical{
 		v.start();
 		v.stop();
 		
+		
 		Vahical.main(args);
+		//Vahical.show();
+		Demo d=new Demo();
+		d.show();
+		
 	}
 
 	@Override
@@ -20,6 +25,12 @@ public class Demo implements  Vahical{
 	public void stop() {
 
 		System.out.println("demo stop");
+	}
+
+	@Override
+	public void show() {
+		
+		I1.super.show();
 	}
 	
 }
