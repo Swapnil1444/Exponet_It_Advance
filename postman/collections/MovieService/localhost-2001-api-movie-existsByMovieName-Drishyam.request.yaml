@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:2001/api/movie/existsByMovieName/Drishyam
+description: ""
+url: localhost:2001/api/movie/existsByMovieName/Drishyam
+method: GET
+order: 7000

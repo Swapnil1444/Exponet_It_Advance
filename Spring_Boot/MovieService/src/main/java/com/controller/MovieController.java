@@ -61,4 +61,23 @@ public class MovieController {
 				.statusCode(302).timeStamp(LocalDateTime.now()).success(true).build(),HttpStatus.FOUND);
 	}
 	
+	
+	@GetMapping("/getByDirector/{director}")
+	public ResponseEntity<MovieApiResponce> getByDirector(@PathVariable("director") String director){
+		return new ResponseEntity<MovieApiResponce>(MovieApiResponce.builder()
+				.data(movieService.getByDirector(director)).msg(director+" get movies ").statusCode(302).timeStamp(LocalDateTime.now()).success(true).build(), HttpStatus.ACCEPTED);
+	}
+	
+	@GetMapping("/getByActor/{actor}")
+	public ResponseEntity<MovieApiResponce> getByActor(@PathVariable("actor") String actor){
+		return new ResponseEntity<MovieApiResponce>(MovieApiResponce.builder()
+				.data(movieService.getByActor(actor)).msg(actor+" get movies ").statusCode(302).timeStamp(LocalDateTime.now()).success(true).build(), HttpStatus.ACCEPTED);
+	}
+	@GetMapping("/existsByMovieName/{movieName}")
+	public ResponseEntity<MovieApiResponce> existsByMovieName(@PathVariable("movieName") String movieName){
+		return new ResponseEntity<MovieApiResponce>(MovieApiResponce.builder()
+				.data(movieService.existsByMovieName(movieName)).msg(movieName+" Chack movies ").statusCode(302).timeStamp(LocalDateTime.now()).success(true).build(), HttpStatus.ACCEPTED);
+	}
+	
+	
 }

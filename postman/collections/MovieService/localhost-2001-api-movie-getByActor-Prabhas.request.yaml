@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:2001/api/movie/getByActor/Prabhas
+description: ""
+url: localhost:2001/api/movie/getByActor/Prabhas
+method: GET
+order: 6000

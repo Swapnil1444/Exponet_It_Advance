@@ -1,6 +1,5 @@
 package com.service;
 
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -50,28 +49,59 @@ public class MovieService {
 		log.debug("get all Movies");
 //		Pageable pageable=PageRequest.of(0, 5);
 //		movieRepo.findAll(pageable);
-		List<Movie> movies =  movieRepo.findAll();
+		List<Movie> movies = movieRepo.findAll();
 		List<MovieResponse> movieResponses = new ArrayList<>();
 		for (Movie movie : movies) {
 			movieResponses.add(mapper.map(movie, MovieResponse.class));
 		}
-		log.info("get count {} return movies",movieResponses.size());
+		log.info("get count {} return movies", movieResponses.size());
 		return movieResponses;
 
 	}
 
 	public List<MovieResponse> getByName(String name) {
-		
+
 		log.debug("get all Movies");
 
-		List<Movie> movies =  movieRepo.searchByName(name);
+		List<Movie> movies = movieRepo.searchByName(name);
 		List<MovieResponse> movieResponses = new ArrayList<>();
 		for (Movie movie : movies) {
 			movieResponses.add(mapper.map(movie, MovieResponse.class));
 		}
-		log.info("get count {} return movies",movieResponses.size());
-		
+		log.info("get count {} return movies", movieResponses.size());
+
 		return movieResponses;
+	}
+
+	public List<MovieResponse> getByDirector(String director) {
+		log.debug("getByDirector all Movies");
+
+		List<Movie> movies = movieRepo.getByDirector(director);
+		List<MovieResponse> movieResponses = new ArrayList<>();
+		for (Movie movie : movies) {
+			movieResponses.add(mapper.map(movie, MovieResponse.class));
+		}
+		log.info("getByDirector count {} return movies", movieResponses.size());
+		return movieResponses;
+
+	}
+
+	public Object getByActor(String actor) {
+
+		log.debug("getByDirector all Movies");
+
+		List<Movie> movies = movieRepo.getByActor(actor);
+		List<MovieResponse> movieResponses = new ArrayList<>();
+		for (Movie movie : movies) {
+			movieResponses.add(mapper.map(movie, MovieResponse.class));
+		}
+		log.info("getByActor count {} return movies", movieResponses.size());
+		return movieResponses;
+	}
+
+	public boolean existsByMovieName(String movieName) {
+
+		return movieRepo.existsByMovieName(movieName);
 	}
 
 }
